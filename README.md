@@ -12,35 +12,45 @@
 
 ```powershell
 # Add the bucket
-scoop bucket add vulnetix https://github.com/Vulnesis/scoop-bucket
+scoop bucket add vulnesis https://github.com/Vulnesis/scoop-bucket
 
 # Install the CLI
-scoop install vulnetix
+scoop install vulnesis
 
 # Verify installation
-vulnetix --version
+vulnesis version
 ```
 
 ## Upgrade
 
+The CLI package was `vulnetix` until 4.27.0. It is now `vulnesis`, restarted at 0.0.1, and Scoop
+cannot rename a package, so move over once:
+
 ```powershell
-scoop update vulnetix
+scoop uninstall vulnetix
+scoop install vulnesis
+```
+
+After that:
+
+```powershell
+scoop update vulnesis
 ```
 
 ## Uninstall
 
 ```powershell
-scoop uninstall vulnetix
+scoop uninstall vulnesis
 
 # Optionally remove the bucket
-scoop bucket rm vulnetix
+scoop bucket rm vulnesis
 ```
 
 ## Available Packages
 
 | Package | Description |
 |---------|-------------|
-| `vulnetix` | Vulnesis CLI for vulnerability management |
+| `vulnesis` | Vulnesis CLI for vulnerability management |
 | `belai` | Role-managed, injection-safe LLM coding harness |
 | `keleustes` | Desktop Software Factory that coordinates belai hosts |
 
