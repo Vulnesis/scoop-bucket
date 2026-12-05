@@ -34,7 +34,16 @@ for f in "${files[@]}"; do
   repo=$(jq -r '.checkver.github // empty' "$f" | sed -E 's#^https://github.com/##; s#/$##')
   [ -n "$repo" ] || { echo "$name: no checkver.github; skipped"; continue; }
   cur=$(jq -r '.version' "$f")
-  tag=$(gh api "repos/$repo/releases/latest" --jq .tag_name 2>/dev/null || true)
+  # A manifest on a pre-release follows pre-releases: releases/latest skips
+  # them, so a project with only pre-releases has none (keleustes sat at
+  # 0.1.0-rc.3 past rc.6). gh prints a failed call's error body on stdout,
+  # so a failure must leave tag empty rather than holding that JSON.
+  if [[ $cur == *-* ]]; then
+    tag=$(gh api "repos/$repo/releases?per_page=30" \
+      --jq '[.[] | select(.draft | not)] | first | .tag_name // empty' 2>/dev/null) || tag=""
+  else
+    tag=$(gh api "repos/$repo/releases/latest" --jq .tag_name 2>/dev/null) || tag=""
+  fi
   [ -n "$tag" ] || { echo "$name: $repo has no latest release"; continue; }
   new=${tag#v}
   if [ "$new" = "$cur" ]; then echo "$name: at $cur"; continue; fi
