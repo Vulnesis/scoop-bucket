@@ -1,16 +1,16 @@
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "description": "Role-managed, injection-safe LLM coding harness",
     "homepage": "https://github.com/Vulnesis/belai",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vulnesis/belai/releases/download/v0.2.1/belai-bert-guardrails-windows-amd64.exe#/belai.exe",
-            "hash": "3f1589ee0391aa89f359d09f9dd2996f5cadd14a0b1d4ec540406aaa9c13e376"
+            "url": "https://github.com/Vulnesis/belai/releases/download/v0.2.2/belai-bert-guardrails-windows-amd64.exe#/belai.exe",
+            "hash": "240f58c56b60df466e0327569d4d465a7c2b0bf79120745883dcf8d06cd3d9ac"
         },
         "arm64": {
-            "url": "https://github.com/Vulnesis/belai/releases/download/v0.2.1/belai-bert-guardrails-windows-arm64.exe#/belai.exe",
-            "hash": "c56bc3b97f8e27eea79778c8ca657ea8fc737c11a82fe9b794590fb6c7aae850"
+            "url": "https://github.com/Vulnesis/belai/releases/download/v0.2.2/belai-bert-guardrails-windows-arm64.exe#/belai.exe",
+            "hash": "715643020db2f7979899bc8669fad95cb59ae760783a36611a4c334c3d32647e"
         }
     },
     "bin": "belai.exe",
