@@ -1,12 +1,12 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "Desktop Software Factory that coordinates belai hosts",
     "homepage": "https://github.com/Vulnesis/keleustes",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vulnesis/keleustes/releases/download/v0.3.0/keleustes-windows-amd64.exe#/keleustes.exe",
-            "hash": "3143f0b215fa40ef7ac213631402bd1ff4579b7223cf8d2e04a70c9337fa49dd"
+            "url": "https://github.com/Vulnesis/keleustes/releases/download/v0.3.1/keleustes-windows-amd64.exe#/keleustes.exe",
+            "hash": "6b7145dfaa5ca7c53b5a37ff8ac81bc65d66496968ae812411fbab9239353e46"
         }
     },
     "bin": "keleustes.exe",
