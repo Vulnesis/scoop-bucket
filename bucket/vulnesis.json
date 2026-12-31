@@ -1,16 +1,16 @@
 {
-    "version": "0.18.0",
+    "version": "0.18.1",
     "description": "Vulnesis CLI for vulnerability management",
     "homepage": "https://github.com/Vulnesis/cli",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vulnesis/cli/releases/download/v0.18.0/vulnesis-windows-amd64.exe#/vulnesis.exe",
-            "hash": "4abd0ef22837687b86530d7c184efc4b2abbb44d75f1a1e662a5e934f97a34e1"
+            "url": "https://github.com/Vulnesis/cli/releases/download/v0.18.1/vulnesis-windows-amd64.exe#/vulnesis.exe",
+            "hash": "84dbda3d6d1e407083c3194caeb53e3322b385aaf8d2b315d50fd8fe53b76686"
         },
         "arm64": {
-            "url": "https://github.com/Vulnesis/cli/releases/download/v0.18.0/vulnesis-windows-arm64.exe#/vulnesis.exe",
-            "hash": "d552ab910b1fd1344475a43e20d7e050402df6223b763a86ac091ffedad884c5"
+            "url": "https://github.com/Vulnesis/cli/releases/download/v0.18.1/vulnesis-windows-arm64.exe#/vulnesis.exe",
+            "hash": "52a1958b768c598826dba2f0fc119c04a298618502dab760f728c3e1414ee624"
         }
     },
     "bin": "vulnesis.exe",
